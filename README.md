@@ -1,5 +1,17 @@
 # RAG-Powered Decision System
 
+[![CI/CD Pipeline](https://img.shields.io/github/actions/workflow/status/Cappuccino-san/rag-decision-system/ci.yml?logo=github&label=CI%2FCD%20Pipeline)](https://github.com/Cappuccino-san/rag-decision-system/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/fastapi-API-009688?logo=fastapi&logoColor=white)
+![LangChain](https://img.shields.io/badge/langchain-structured-1C3C3C?logo=langchain&logoColor=white)
+![Pydantic](https://img.shields.io/badge/pydantic-v2-E92063?logo=pydantic&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-ready-2496ED?logo=docker&logoColor=white)
+<br>
+![License](https://img.shields.io/badge/License-MIT-9e9e9e)
+![RAG](https://img.shields.io/badge/RAG-Semantic_Search_%2B_Citations-1B4F72)
+![Decisions](https://img.shields.io/badge/Decisions-Deterministic_Guardrails-1B4F72)
+![Offline](https://img.shields.io/badge/Quickstart-Offline_%2F_No_API_Key-1B4F72)
+
 Semantic search over policy documents that returns a **structured decision** —
 `approve`, `flag`, `reject`, or `needs_human_review` — with **citations** to
 the exact policy evidence and a **confidence score computed from the
