@@ -22,8 +22,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
-from rag_decision_system.config import Settings  # noqa: E402
-from rag_decision_system.pipeline import DecisionSystem  # noqa: E402
+from rag_decision_system.config import Settings
+from rag_decision_system.pipeline import DecisionSystem
 
 ROOT = Path(__file__).resolve().parents[1]
 
